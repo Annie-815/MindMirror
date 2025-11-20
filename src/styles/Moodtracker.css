@@ -1,0 +1,85 @@
+.mood-tracker-page {
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: sans-serif;
+  background: #f9f7ff;
+  color: #333;
+}
+
+.mood-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  padding: 0.5rem 1rem;
+  background-color: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.mood-selection h2,
+.mood-notes h2 {
+  margin-bottom: 1rem;
+}
+
+.mood-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.mood-btn {
+  padding: 1rem;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  transition: all 0.2s;
+}
+
+.mood-btn:hover {
+  transform: scale(1.05);
+  border-color: #8b5cf6;
+}
+
+.mood-btn.selected {
+  border-color: #8b5cf6;
+  background-color: #ede9fe;
+}
+
+.emoji {
+  font-size: 2rem;
+}
+
+.mood-notes textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.save-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
